@@ -1,14 +1,18 @@
-<p align="center"><a href="https://github.com/zlgbalrsum/secrets-of-grindea-ko-patch/releases/download/v1.0.0/secrets-of-grindea-ko-patch-v1.0.0.zip"><img src="guide/sky.png" width="100%" alt="시크릿 오브 그린디아 · 비공식 한국어 패치 ZIP 받기"></a></p>
+<p align="center"><a href="https://github.com/zlgbalrsum/secrets-of-grindea-ko-patch/releases/download/v1.0.1/secrets-of-grindea-ko-patch-v1.0.1.zip"><img src="guide/sky.png" width="100%" alt="시크릿 오브 그린디아 · 비공식 한국어 패치 ZIP 받기"></a></p>
 
 <p align="center"><a href="#처음-설치"><img src="guide/start.png" width="32%" alt="처음 설치"></a> <a href="#글자-설정"><img src="guide/type.png" width="32%" alt="글자 설정"></a> <a href="#이전-판-복구"><img src="guide/undo.png" width="32%" alt="이전 판 복구"></a></p>
 
-<p align="center"><b>시크릿 오브 그린디아</b><br>비공식 한글패치 v1.0.0<br>
+<p align="center"><b>시크릿 오브 그린디아</b><br>비공식 한글패치 v1.0.1<br>
 Windows · Steam 빌드 <code>19882739</code> 전용<br>
-<a href="https://github.com/zlgbalrsum/secrets-of-grindea-ko-patch/releases/download/v1.0.0/secrets-of-grindea-ko-patch-v1.0.0.zip">ZIP 받기 (4.23 MB)</a> · <a href="https://github.com/zlgbalrsum/secrets-of-grindea-ko-patch/releases/tag/v1.0.0">배포 안내</a></p>
+<a href="https://github.com/zlgbalrsum/secrets-of-grindea-ko-patch/releases/download/v1.0.1/secrets-of-grindea-ko-patch-v1.0.1.zip">ZIP 받기 (4.25 MB)</a> · <a href="https://github.com/zlgbalrsum/secrets-of-grindea-ko-patch/releases/tag/v1.0.1">배포 안내</a></p>
+
+<p align="center"><a href="#카드-획득"><img src="guide/cards.png" width="420" alt="카드 획득 설정 · 기본 꺼짐"></a></p>
 
 대사와 선택지 9,500개, 메뉴와 설명 5,500개를 대조하고 간판과 지역 이름이 들어간 그림 148장을 한글로 바꿨습니다. 게임 안에서 **163개 버전의 패치 노트**도 읽을 수 있습니다. 일부 고유명사와 그림에 새겨진 글자는 영문으로 남아 있습니다.
 
 ## 처음 설치
+
+> **예전 카드 사냥 도감을 설치했다면** 게임 종료 → 도감의 **모드 빼기** → 한글패치 설치기의 **다시 확인**
 
 1. 게임과 번역 도구를 닫고 위의 **ZIP 받기**를 누릅니다. 받은 파일을 게임 폴더 밖의 새 폴더에 모두 풉니다.
 2. Steam 라이브러리에서 **Secrets of Grindea**를 우클릭한 뒤 **관리 → 로컬 파일 탐색**을 선택합니다.
@@ -17,6 +21,10 @@ Windows · Steam 빌드 <code>19882739</code> 전용<br>
 5. 게임을 실행하고 <b>Options → Game → Language</b>에서 좌우 방향키로 <strong>GrindeaKR</strong>를 고릅니다. <kbd>Z</kbd>로 확정하고 <kbd>X</kbd>로 메뉴를 나오면 선택이 저장됩니다.
 
 > <strong>Browse Translations</strong>를 열거나 워크숍을 구독할 필요가 없습니다. 설치기가 이 PC에 설치된 영문판을 읽어 한글 대사와 그림을 만듭니다. 원래 실행 파일과 영문 자료는 그대로 유지됩니다.
+
+### 1.0.0에서 갱신
+
+새 ZIP을 다른 폴더에 풀기 → <strong>그린디아 한국어.exe</strong> → 게임 폴더 선택 → <strong>새 판으로</strong> → Steam에서 평소처럼 실행
 
 ## 글자 설정
 
@@ -27,6 +35,37 @@ Windows · Steam 빌드 <code>19882739</code> 전용<br>
 메인 메뉴에서 <kbd>Tab</kbd>을 누르면 **0.55c부터 1.10k까지** 버전별 변경 사항을 볼 수 있습니다. 좌우 방향키로 버전을 고르고 위아래 방향키로 스크롤합니다. 게임패드에서는 화면 아래에 표시된 버튼(<kbd>RB</kbd> · <kbd>R1</kbd> · <kbd>R</kbd>)을 사용합니다.
 
 **패치 노트가 영어로 나온다면** 게임을 종료한 뒤 설치기 아래의 <strong>넣기</strong>를 눌러 게임 안 글자 조절을 켜세요. 다른 모드가 같은 실행 설정 파일을 쓰고 있다면 해당 파일을 덮어쓰지 마세요.
+
+## 카드 획득
+
+**처음에는 끄기** · 수집가 시험을 마친 **1인 스토리**에서 원래 카드를 떨어뜨리는 일반 적의 첫 카드만 대상. 아직 얻지 못한 카드에 한해 원래 추첨에 실패했을 때 한 번 더 추첨.
+
+- **설치기** → <strong>카드 획득 · 꺼짐</strong> → 단계 선택 → **저장**
+- **게임 중** <kbd>F5</kbd> → 네 번째 **보석 탭** → 단계 선택 → **저장**
+- <kbd>F6</kbd>을 누르면 저장한 단계와 비교. 다시 누르면 방금 고른 단계로 복귀.
+
+| 단계 | 마리당 증가 | 상한 |
+|:---|---:|---:|
+| 끄기 | 없음 | 0% |
+| 가볍게 | +0.02%p | 3% |
+| 보통 | +0.05%p | 5% |
+| 넉넉하게 | +0.10%p | 10% |
+
+**추가 추첨 확률**은 같은 적의 도감 처치 수가 기준. 첫 처치에는 0%, 두 번째부터 표의 수치만큼 증가. 정해진 획득 보장 횟수는 없음.
+
+> **보통 · 21마리째 예시**<br>
+> 추가 추첨은 20 × 0.05%p로 **1%**. 원래 확률도 1%라고 가정하면 이번 처치에서 얻을 확률은 **1.99%**. 설치기의 **예시 처치 수** <kbd>−10</kbd>과 <kbd>+10</kbd>은 미리보기만 변경.
+
+<details>
+<summary><b>끄기·취소와 오류 도움말</b></summary>
+
+- **끄기 → 저장** 또는 **초기화 → 저장**으로 원래 확률로 복귀. 이미 얻은 카드는 그대로.
+- **취소**로 변경을 버리기. 게임에서 저장 여부를 물으면 **아니요** 선택.
+- **제외 대상**은 전리품이 없는 적, 보스, 멀티플레이, 아케이드, 중복 카드 모드, 카드 획득이 꺼진 판.
+- **카드 획득**을 누를 수 없다면 게임을 종료한 뒤 설치기의 **새 판으로** 또는 글자 조절 **넣기**부터 확인. 저장 오류가 뜨면 다른 설정 창을 닫고 **다시 확인**.
+- 영어로 바꿔도 선택한 단계는 유지. 게임 안 조절판을 빼면 보정도 중지. 단계는 게임 폴더의 <code>GrindeaLive/card-bonus.txt</code>에 글자 설정과 따로 저장.
+
+</details>
 
 ## 이전 판 복구
 
@@ -53,13 +92,13 @@ Windows · Steam 빌드 <code>19882739</code> 전용<br>
 <details>
 <summary><b>다운로드 파일 확인</b></summary>
 
-파일명 <code>secrets-of-grindea-ko-patch-v1.0.0.zip</code>
+파일명 <code>secrets-of-grindea-ko-patch-v1.0.1.zip</code>
 
-크기 4,227,220바이트
+크기 4,246,861바이트
 
 SHA-256
 
-<code>c36a9204455eef5c28faef9f85816f1fc4a1eeb7f81cac85cde187c738650bc8</code>
+<code>3dde1ea58a3348829a02c824fb8e3dd6bdc676501eef9ef78430b0480735bc6f</code>
 
 </details>
 
