@@ -1,14 +1,23 @@
-<p align="center"><a href="https://github.com/zlgbalrsum/secrets-of-grindea-ko-patch/releases/download/v1.0.1/secrets-of-grindea-ko-patch-v1.0.1.zip"><img src="guide/sky.png" width="100%" alt="시크릿 오브 그린디아 · 비공식 한국어 패치 ZIP 받기"></a></p>
+<p align="center"><a href="https://github.com/zlgbalrsum/secrets-of-grindea-ko-patch/releases/download/v1.0.2/secrets-of-grindea-ko-patch-v1.0.2.zip"><img src="guide/sky.png" width="100%" alt="시크릿 오브 그린디아 · 비공식 한국어 패치 ZIP 받기"></a></p>
 
 <p align="center"><a href="#처음-설치"><img src="guide/start.png" width="32%" alt="처음 설치"></a> <a href="#글자-설정"><img src="guide/type.png" width="32%" alt="글자 설정"></a> <a href="#이전-판-복구"><img src="guide/undo.png" width="32%" alt="이전 판 복구"></a></p>
 
-<p align="center"><b>시크릿 오브 그린디아</b><br>비공식 한글패치 v1.0.1<br>
+<p align="center"><b>시크릿 오브 그린디아</b><br>비공식 한글패치 v1.0.2<br>
 Windows · Steam 빌드 <code>19882739</code> 전용<br>
-<a href="https://github.com/zlgbalrsum/secrets-of-grindea-ko-patch/releases/download/v1.0.1/secrets-of-grindea-ko-patch-v1.0.1.zip">ZIP 받기 (4.25 MB)</a> · <a href="https://github.com/zlgbalrsum/secrets-of-grindea-ko-patch/releases/tag/v1.0.1">배포 안내</a></p>
+<a href="https://github.com/zlgbalrsum/secrets-of-grindea-ko-patch/releases/download/v1.0.2/secrets-of-grindea-ko-patch-v1.0.2.zip">ZIP 받기 (4.25 MB)</a> · <a href="https://github.com/zlgbalrsum/secrets-of-grindea-ko-patch/releases/tag/v1.0.2">배포 안내</a></p>
 
 <p align="center"><a href="#카드-획득"><img src="guide/cards.png" width="420" alt="카드 획득 설정 · 기본 꺼짐"></a></p>
 
 대사와 선택지 9,500개, 메뉴와 설명 5,500개를 대조하고 간판과 지역 이름이 들어간 그림 148장을 한글로 바꿨습니다. 게임 안에서 **163개 버전의 패치 노트**도 읽을 수 있습니다. 일부 고유명사와 그림에 새겨진 글자는 영문으로 남아 있습니다.
+
+## 1.0.2에서 바뀐 점
+
+- 캐릭터 화면을 연 채 글자를 바꿔도 제목이 작아지거나 잘리지 않습니다.
+- 외곽선과 그림자를 켜도 메뉴 제목이 뭉개지지 않습니다.
+- 저장하던 중 컴퓨터가 꺼지거나 설정 파일이 깨져도 글자 설정과 카드 획득 설정을 다시 저장할 수 있습니다. 깨진 글자 설정 파일은 <code>GrindeaLive/settings.txt.bak</code>에 남습니다.
+- 카드 획득을 켜 둔 1.0.1에서도 바로 갱신할 수 있습니다. 고른 단계와 글자 설정은 그대로 남습니다. 1.0.1에서 이미 깨진 <code>settings.txt</code>가 있으면 설치기가 갱신 전에 알려 줍니다. 그 파일을 게임 폴더 밖으로 옮기고 <strong>새 판으로</strong>를 다시 누르세요.
+
+고친 화면은 게임의 그리기 기능으로 시험했습니다. 실제 플레이로 모든 화면을 확인하지는 못했습니다. 퀘스트 창과 가게 등에는 영어가 일부 남아 있습니다.
 
 ## 처음 설치
 
@@ -22,7 +31,7 @@ Windows · Steam 빌드 <code>19882739</code> 전용<br>
 
 > <strong>Browse Translations</strong>를 열거나 워크숍을 구독할 필요가 없습니다. 설치기가 이 PC에 설치된 영문판을 읽어 한글 대사와 그림을 만듭니다. 원래 실행 파일과 영문 자료는 그대로 유지됩니다.
 
-### 1.0.0에서 갱신
+### 1.0.0이나 1.0.1에서 갱신
 
 새 ZIP을 다른 폴더에 풀기 → <strong>그린디아 한국어.exe</strong> → 게임 폴더 선택 → <strong>새 판으로</strong> → Steam에서 평소처럼 실행
 
@@ -92,13 +101,13 @@ Windows · Steam 빌드 <code>19882739</code> 전용<br>
 <details>
 <summary><b>다운로드 파일 확인</b></summary>
 
-파일명 <code>secrets-of-grindea-ko-patch-v1.0.1.zip</code>
+파일명 <code>secrets-of-grindea-ko-patch-v1.0.2.zip</code>
 
-크기 4,246,861바이트
+크기 4,250,530바이트
 
 SHA-256
 
-<code>3dde1ea58a3348829a02c824fb8e3dd6bdc676501eef9ef78430b0480735bc6f</code>
+<code>c70876f3e6dbd2989f9da88644a1ff64a5cf8bde48319e720edc7f91caaeb864</code>
 
 </details>
 
